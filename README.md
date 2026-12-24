@@ -9,3 +9,7 @@ Research notes on whether a system can preserve specified constraints when its u
 - [Model-swap experiment](./xmod) sketches a continuity test.
 
 The default branch contains design notes and experiment fragments. The package layout described in the notes is proposed. Reproducing the experiments requires assembling the implementation and tests.
+
+## Related evidence
+
+[Agreement isn't always enough — LinkedAIS research diary](https://www.linkedais.com/evidence#diary-agreement-isnt-proof) describes a small synthetic reviewer-eligibility example: pairwise agreement need not imply a common acceptable reviewer across all constraints. It is a mathematical illustration, not a measured model-swap result or evidence that the proposed package is deployed.
