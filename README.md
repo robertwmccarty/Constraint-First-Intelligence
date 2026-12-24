@@ -12,4 +12,4 @@ The default branch contains design notes and experiment fragments. The package l
 
 ## Related evidence
 
-[Agreement isn't always enough — LinkedAIS research diary](https://www.linkedais.com/evidence#diary-agreement-isnt-proof) describes a small synthetic reviewer-eligibility example: pairwise agreement need not imply a common acceptable reviewer across all constraints. It is a mathematical illustration, not a measured model-swap result or evidence that the proposed package is deployed.
+[Agreement isn't always enough — LinkedAIS research diary](https://www.linkedais.com/evidence#diary-agreement-isnt-proof) describes a small synthetic reviewer-eligibility example: pairwise agreement need not imply a common acceptable reviewer across all constraints. It is a mathematical illustration, not a measured model-swap result or evidence that the proposed package is deployed. [Reproduce the enumeration and inspect its limitations](./reviewer-compatibility.md).
