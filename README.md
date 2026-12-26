@@ -17,3 +17,5 @@ The default branch contains design notes and experiment fragments. The package l
 - [Versioned memory transfer baseline](./versioned-transfer-baseline.md) — byte-exact reconstruction on a real source revision; 10.94% fewer gzipped bytes warm, 62.17% more cold. Includes reproducible source and raw measurements.
 
 - [Selective evidence retrieval versus a cached source](./experiments/evidence-retrieval-2026-12-26/) — negative result on nine retrospective questions; includes pinned source, reproduction script and complete results.
+
+- [Version-aware evidence cache versus local retrieval](./experiments/evidence-cache-2026-12-26/) — six pinned public documents and frozen self-authored questions; cache reduces some retransmission but loses to full local state over the tested session.

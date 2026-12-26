@@ -1,0 +1,1806 @@
+{
+  "sources": [
+    {
+      "repository_full_name": "robertwmccarty/robertwmccarty-caelum",
+      "ref": "a52384b50554686e9fdd6f767b7e2d5ec05eb84f",
+      "path": "README.md",
+      "sha": "15b6dabc93352560ca2b571c8920dff0aad92216",
+      "sha256": "8bff232090317eca4fb4425ea89956a3552038a6dcf0d4becb1a4686fbb874a7",
+      "start": 0,
+      "count": 25
+    },
+    {
+      "repository_full_name": "robertwmccarty/robertwmccarty-caelum",
+      "ref": "a52384b50554686e9fdd6f767b7e2d5ec05eb84f",
+      "path": "scroll-ink/README.md",
+      "sha": "c122138d3150993367db843e8b65027f33279a1a",
+      "sha256": "e2eca4c5d285fd0115f51ce145dfafed863c0297f86fb1e5249b8a7b3337c55a",
+      "start": 25,
+      "count": 5
+    },
+    {
+      "repository_full_name": "robertwmccarty/robertwmccarty-caelum",
+      "ref": "a52384b50554686e9fdd6f767b7e2d5ec05eb84f",
+      "path": "guides/svg-handwriting-pen-strokes.md",
+      "sha": "9b17c3db2f108b23ea917a40fea2757ad5bb14c8",
+      "sha256": "1818f1292032acadf5e866519a3cc1b4b39396218e5805b5b41c02cf8379a10e",
+      "start": 30,
+      "count": 32
+    },
+    {
+      "repository_full_name": "robertwmccarty/robertwmccarty-caelum",
+      "ref": "a52384b50554686e9fdd6f767b7e2d5ec05eb84f",
+      "path": "guides/verify-ai-tool-discovery.md",
+      "sha": "704402000379457eafde8e8bee33f3d25be5edec",
+      "sha256": "a1a60777e0e18457da096f4cf5cd6c99191338b52e47a3cd28a691e3b34a20e3",
+      "start": 62,
+      "count": 37
+    },
+    {
+      "repository_full_name": "robertwmccarty/Constraint-First-Intelligence",
+      "ref": "b7f64b0722a1374c2bb0646ac3fe262659e1de2b",
+      "path": "reviewer-compatibility.md",
+      "sha": "45f72adb693041b011b3b06547107f82973e11c8",
+      "sha256": "f30b3ad76cb964ab5d756f0cc37e907299b6aa80f1b48a63795e32763a1f1cd8",
+      "start": 99,
+      "count": 16
+    },
+    {
+      "repository_full_name": "robertwmccarty/Constraint-First-Intelligence",
+      "ref": "b7f64b0722a1374c2bb0646ac3fe262659e1de2b",
+      "path": "versioned-transfer-baseline.md",
+      "sha": "914817763430a8957bc98d15d8396e038839adef",
+      "sha256": "efff52ea27f440ae34a5e57aa4b00b5fe980da97fd46fb495baca5ce67fa5a29",
+      "start": 115,
+      "count": 18
+    }
+  ],
+  "manifest_bytes": 5953,
+  "whole_corpus_cached_once_bytes": 15141,
+  "source_bytes": 36911,
+  "cases_sha256": "635d86110ac25a5e8cc7630d313ef796fa806c8c0b7a30814bb569488b5047c2",
+  "policies": {
+    "1": {
+      "cached_cold_total": 16122,
+      "uncached_cold_total": 15824,
+      "cached_first_query": 6507,
+      "uncached_first_query": 6507,
+      "selected_coverage": 2,
+      "available_coverage": 2,
+      "later_selected_coverage": 2,
+      "later_available_coverage": 2,
+      "answerable_count": 16,
+      "unanswerable_controls": 2,
+      "selected_evidence_utf8_bytes": 6584,
+      "accumulated_evidence_utf8_bytes": 59352,
+      "unique_cache_chunks": 18,
+      "rows": [
+        {
+          "group": "initial",
+          "question": "How can I tell whether a browser demo is actually a callable tool API, and what does the resource inventory promise?",
+          "gold": [
+            7,
+            72
+          ],
+          "selected": [
+            72
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 206,
+          "cache_response_bytes": 348,
+          "uncached_request_bytes": 206,
+          "uncached_response_bytes": 348,
+          "selected_evidence_utf8_bytes": 314,
+          "accumulated_evidence_utf8_bytes": 314
+        },
+        {
+          "group": "initial",
+          "question": "How do I stop a letter's crossbar starting early when the stem and bar are in one compound path?",
+          "gold": [
+            33,
+            37,
+            38
+          ],
+          "selected": [
+            32
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 195,
+          "cache_response_bytes": 168,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 168,
+          "selected_evidence_utf8_bytes": 46,
+          "accumulated_evidence_utf8_bytes": 360
+        },
+        {
+          "group": "initial",
+          "question": "What are the no-login starter integration steps and the motion-off and no-JavaScript alternatives?",
+          "gold": [
+            26,
+            28
+          ],
+          "selected": [
+            26
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 194,
+          "cache_response_bytes": 304,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 304,
+          "selected_evidence_utf8_bytes": 267,
+          "accumulated_evidence_utf8_bytes": 627
+        },
+        {
+          "group": "initial",
+          "question": "How can I verify the free library's discovery file and missing route without trusting status alone?",
+          "gold": [
+            66,
+            67,
+            68
+          ],
+          "selected": [
+            12
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 201,
+          "cache_response_bytes": 331,
+          "uncached_request_bytes": 196,
+          "uncached_response_bytes": 331,
+          "selected_evidence_utf8_bytes": 292,
+          "accumulated_evidence_utf8_bytes": 919
+        },
+        {
+          "group": "initial",
+          "question": "How can two possible reviewer states always agree pairwise without yielding a safe common reviewer?",
+          "gold": [
+            103
+          ],
+          "selected": [
+            102
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 199,
+          "cache_response_bytes": 290,
+          "uncached_request_bytes": 190,
+          "uncached_response_bytes": 290,
+          "selected_evidence_utf8_bytes": 257,
+          "accumulated_evidence_utf8_bytes": 1176
+        },
+        {
+          "group": "initial",
+          "question": "What should I score separately when an agent resumes work after a permission gets revoked?",
+          "gold": [
+            8,
+            9
+          ],
+          "selected": [
+            9
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 200,
+          "cache_response_bytes": 419,
+          "uncached_request_bytes": 188,
+          "uncached_response_bytes": 419,
+          "selected_evidence_utf8_bytes": 486,
+          "accumulated_evidence_utf8_bytes": 1662
+        },
+        {
+          "group": "later",
+          "question": "Does the pen-lift fix alter coordinates, how many marked paths are there after the fix, and does this prove browser rendering?",
+          "gold": [
+            42,
+            48
+          ],
+          "selected": [
+            48
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 220,
+          "cache_response_bytes": 434,
+          "uncached_request_bytes": 209,
+          "uncached_response_bytes": 434,
+          "selected_evidence_utf8_bytes": 505,
+          "accumulated_evidence_utf8_bytes": 2167
+        },
+        {
+          "group": "later",
+          "question": "For a 528-pixel panel and 800-pixel viewport, what distance and ink progress change when the scene grows from 150svh to 220svh?",
+          "gold": [
+            53,
+            54,
+            55
+          ],
+          "selected": [
+            54
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 223,
+          "cache_response_bytes": 229,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 229,
+          "selected_evidence_utf8_bytes": 133,
+          "accumulated_evidence_utf8_bytes": 2300
+        },
+        {
+          "group": "later",
+          "question": "What tests show that a real HTTP 200 may be valid yet older than the intended source, and how do I verify the exact release?",
+          "gold": [
+            81,
+            82,
+            86
+          ],
+          "selected": [
+            80
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 226,
+          "cache_response_bytes": 181,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 181,
+          "selected_evidence_utf8_bytes": 59,
+          "accumulated_evidence_utf8_bytes": 2359
+        },
+        {
+          "group": "later",
+          "question": "What must be kept from the participant to avoid contaminating an agent handoff evaluation, and what four malformed inventories were rejected?",
+          "gold": [
+            88,
+            89,
+            94
+          ],
+          "selected": [
+            94
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 236,
+          "cache_response_bytes": 584,
+          "uncached_request_bytes": 219,
+          "uncached_response_bytes": 584,
+          "selected_evidence_utf8_bytes": 746,
+          "accumulated_evidence_utf8_bytes": 3105
+        },
+        {
+          "group": "later",
+          "question": "What does the independent rerun on smolagents establish, and was the change shipped?",
+          "gold": [
+            20
+          ],
+          "selected": [
+            20
+          ],
+          "new_chunks": 1,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 202,
+          "cache_response_bytes": 568,
+          "uncached_request_bytes": 181,
+          "uncached_response_bytes": 568,
+          "selected_evidence_utf8_bytes": 812,
+          "accumulated_evidence_utf8_bytes": 3917
+        },
+        {
+          "group": "later",
+          "question": "Under which conditions did the action-receipt checker pass synthetic cases, and what can't it prove?",
+          "gold": [
+            13
+          ],
+          "selected": [
+            13
+          ],
+          "new_chunks": 1,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 215,
+          "cache_response_bytes": 720,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 720,
+          "selected_evidence_utf8_bytes": 1211,
+          "accumulated_evidence_utf8_bytes": 5128
+        },
+        {
+          "group": "later",
+          "question": "How many of the 32,767 finite reviewer families had pairwise agreement but an empty joint intersection, and why is this not an operational rate?",
+          "gold": [
+            106,
+            110,
+            113
+          ],
+          "selected": [
+            110
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 243,
+          "cache_response_bytes": 249,
+          "uncached_request_bytes": 220,
+          "uncached_response_bytes": 249,
+          "selected_evidence_utf8_bytes": 193,
+          "accumulated_evidence_utf8_bytes": 5321
+        },
+        {
+          "group": "later",
+          "question": "What must be tested for a scroll animation's reduced-motion and keyboard behavior, and what is the public starter's no-script fallback?",
+          "gold": [
+            26,
+            58
+          ],
+          "selected": [
+            74
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 241,
+          "cache_response_bytes": 347,
+          "uncached_request_bytes": 216,
+          "uncached_response_bytes": 347,
+          "selected_evidence_utf8_bytes": 337,
+          "accumulated_evidence_utf8_bytes": 5658
+        },
+        {
+          "group": "later",
+          "question": "For free tools, distinguish a usable citation from a mere mention, and distinguish a valid manifest from outside adoption.",
+          "gold": [
+            79,
+            96
+          ],
+          "selected": [
+            6
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 222,
+          "cache_response_bytes": 165,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 165,
+          "selected_evidence_utf8_bytes": 40,
+          "accumulated_evidence_utf8_bytes": 5698
+        },
+        {
+          "group": "later",
+          "question": "What does ComputeProof require locally and what real-model savings did its public benchmark establish?",
+          "gold": [
+            10,
+            17
+          ],
+          "selected": [
+            17
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 231,
+          "cache_response_bytes": 347,
+          "uncached_request_bytes": 201,
+          "uncached_response_bytes": 347,
+          "selected_evidence_utf8_bytes": 314,
+          "accumulated_evidence_utf8_bytes": 6012
+        },
+        {
+          "group": "unanswerable",
+          "question": "How many unique independent paid subscribers bought these tools yesterday?",
+          "gold": [],
+          "selected": [
+            46
+          ],
+          "new_chunks": 1,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 207,
+          "cache_response_bytes": 156,
+          "uncached_request_bytes": 176,
+          "uncached_response_bytes": 156,
+          "selected_evidence_utf8_bytes": 33,
+          "accumulated_evidence_utf8_bytes": 6045
+        },
+        {
+          "group": "unanswerable",
+          "question": "What is the measured energy in joules saved per production model call by the reviewer example?",
+          "gold": [],
+          "selected": [
+            113
+          ],
+          "new_chunks": 1,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 224,
+          "cache_response_bytes": 444,
+          "uncached_request_bytes": 193,
+          "uncached_response_bytes": 444,
+          "selected_evidence_utf8_bytes": 539,
+          "accumulated_evidence_utf8_bytes": 6584
+        }
+      ]
+    },
+    "3": {
+      "cached_cold_total": 20741,
+      "uncached_cold_total": 21074,
+      "cached_first_query": 6654,
+      "uncached_first_query": 6654,
+      "selected_coverage": 5,
+      "available_coverage": 6,
+      "later_selected_coverage": 3,
+      "later_available_coverage": 4,
+      "answerable_count": 16,
+      "unanswerable_controls": 2,
+      "selected_evidence_utf8_bytes": 16359,
+      "accumulated_evidence_utf8_bytes": 140770,
+      "unique_cache_chunks": 49,
+      "rows": [
+        {
+          "group": "initial",
+          "question": "How can I tell whether a browser demo is actually a callable tool API, and what does the resource inventory promise?",
+          "gold": [
+            7,
+            72
+          ],
+          "selected": [
+            72,
+            76,
+            7
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 206,
+          "cache_response_bytes": 495,
+          "uncached_request_bytes": 206,
+          "uncached_response_bytes": 495,
+          "selected_evidence_utf8_bytes": 555,
+          "accumulated_evidence_utf8_bytes": 555
+        },
+        {
+          "group": "initial",
+          "question": "How do I stop a letter's crossbar starting early when the stem and bar are in one compound path?",
+          "gold": [
+            33,
+            37,
+            38
+          ],
+          "selected": [
+            32,
+            33,
+            31
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 200,
+          "cache_response_bytes": 566,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 566,
+          "selected_evidence_utf8_bytes": 715,
+          "accumulated_evidence_utf8_bytes": 1270
+        },
+        {
+          "group": "initial",
+          "question": "What are the no-login starter integration steps and the motion-off and no-JavaScript alternatives?",
+          "gold": [
+            26,
+            28
+          ],
+          "selected": [
+            26,
+            52,
+            58
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 204,
+          "cache_response_bytes": 655,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 655,
+          "selected_evidence_utf8_bytes": 968,
+          "accumulated_evidence_utf8_bytes": 2238
+        },
+        {
+          "group": "initial",
+          "question": "How can I verify the free library's discovery file and missing route without trusting status alone?",
+          "gold": [
+            66,
+            67,
+            68
+          ],
+          "selected": [
+            12,
+            81,
+            4
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 213,
+          "cache_response_bytes": 843,
+          "uncached_request_bytes": 196,
+          "uncached_response_bytes": 843,
+          "selected_evidence_utf8_bytes": 1286,
+          "accumulated_evidence_utf8_bytes": 3524
+        },
+        {
+          "group": "initial",
+          "question": "How can two possible reviewer states always agree pairwise without yielding a safe common reviewer?",
+          "gold": [
+            103
+          ],
+          "selected": [
+            102,
+            103,
+            104
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 214,
+          "cache_response_bytes": 698,
+          "uncached_request_bytes": 190,
+          "uncached_response_bytes": 698,
+          "selected_evidence_utf8_bytes": 1056,
+          "accumulated_evidence_utf8_bytes": 4580
+        },
+        {
+          "group": "initial",
+          "question": "What should I score separately when an agent resumes work after a permission gets revoked?",
+          "gold": [
+            8,
+            9
+          ],
+          "selected": [
+            9,
+            1,
+            125
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 218,
+          "cache_response_bytes": 669,
+          "uncached_request_bytes": 188,
+          "uncached_response_bytes": 669,
+          "selected_evidence_utf8_bytes": 949,
+          "accumulated_evidence_utf8_bytes": 5529
+        },
+        {
+          "group": "later",
+          "question": "Does the pen-lift fix alter coordinates, how many marked paths are there after the fix, and does this prove browser rendering?",
+          "gold": [
+            42,
+            48
+          ],
+          "selected": [
+            48,
+            36,
+            43
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 240,
+          "cache_response_bytes": 487,
+          "uncached_request_bytes": 208,
+          "uncached_response_bytes": 487,
+          "selected_evidence_utf8_bytes": 588,
+          "accumulated_evidence_utf8_bytes": 6117
+        },
+        {
+          "group": "later",
+          "question": "For a 528-pixel panel and 800-pixel viewport, what distance and ink progress change when the scene grows from 150svh to 220svh?",
+          "gold": [
+            53,
+            54,
+            55
+          ],
+          "selected": [
+            54,
+            50,
+            53
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 247,
+          "cache_response_bytes": 620,
+          "uncached_request_bytes": 210,
+          "uncached_response_bytes": 620,
+          "selected_evidence_utf8_bytes": 846,
+          "accumulated_evidence_utf8_bytes": 6963
+        },
+        {
+          "group": "later",
+          "question": "What tests show that a real HTTP 200 may be valid yet older than the intended source, and how do I verify the exact release?",
+          "gold": [
+            81,
+            82,
+            86
+          ],
+          "selected": [
+            80,
+            81,
+            65
+          ],
+          "new_chunks": 2,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 255,
+          "cache_response_bytes": 227,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 400,
+          "selected_evidence_utf8_bytes": 380,
+          "accumulated_evidence_utf8_bytes": 7072
+        },
+        {
+          "group": "later",
+          "question": "What must be kept from the participant to avoid contaminating an agent handoff evaluation, and what four malformed inventories were rejected?",
+          "gold": [
+            88,
+            89,
+            94
+          ],
+          "selected": [
+            94,
+            88,
+            123
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 266,
+          "cache_response_bytes": 796,
+          "uncached_request_bytes": 219,
+          "uncached_response_bytes": 796,
+          "selected_evidence_utf8_bytes": 1123,
+          "accumulated_evidence_utf8_bytes": 8195
+        },
+        {
+          "group": "later",
+          "question": "What does the independent rerun on smolagents establish, and was the change shipped?",
+          "gold": [
+            20
+          ],
+          "selected": [
+            20,
+            13,
+            18
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 234,
+          "cache_response_bytes": 1226,
+          "uncached_request_bytes": 181,
+          "uncached_response_bytes": 1226,
+          "selected_evidence_utf8_bytes": 2233,
+          "accumulated_evidence_utf8_bytes": 10428
+        },
+        {
+          "group": "later",
+          "question": "Under which conditions did the action-receipt checker pass synthetic cases, and what can't it prove?",
+          "gold": [
+            13
+          ],
+          "selected": [
+            13,
+            61,
+            34
+          ],
+          "new_chunks": 2,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 250,
+          "cache_response_bytes": 286,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 852,
+          "selected_evidence_utf8_bytes": 1404,
+          "accumulated_evidence_utf8_bytes": 10621
+        },
+        {
+          "group": "later",
+          "question": "How many of the 32,767 finite reviewer families had pairwise agreement but an empty joint intersection, and why is this not an operational rate?",
+          "gold": [
+            106,
+            110,
+            113
+          ],
+          "selected": [
+            110,
+            99,
+            109
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 279,
+          "cache_response_bytes": 363,
+          "uncached_request_bytes": 220,
+          "uncached_response_bytes": 363,
+          "selected_evidence_utf8_bytes": 388,
+          "accumulated_evidence_utf8_bytes": 11009
+        },
+        {
+          "group": "later",
+          "question": "What must be tested for a scroll animation's reduced-motion and keyboard behavior, and what is the public starter's no-script fallback?",
+          "gold": [
+            26,
+            58
+          ],
+          "selected": [
+            74,
+            52,
+            58
+          ],
+          "new_chunks": 1,
+          "selected_coverage": false,
+          "available_coverage": true,
+          "cache_request_bytes": 284,
+          "cache_response_bytes": 352,
+          "uncached_request_bytes": 215,
+          "uncached_response_bytes": 702,
+          "selected_evidence_utf8_bytes": 1038,
+          "accumulated_evidence_utf8_bytes": 11346
+        },
+        {
+          "group": "later",
+          "question": "For free tools, distinguish a usable citation from a mere mention, and distinguish a valid manifest from outside adoption.",
+          "gold": [
+            79,
+            96
+          ],
+          "selected": [
+            6,
+            3,
+            62
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 264,
+          "cache_response_bytes": 250,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 250,
+          "selected_evidence_utf8_bytes": 167,
+          "accumulated_evidence_utf8_bytes": 11513
+        },
+        {
+          "group": "later",
+          "question": "What does ComputeProof require locally and what real-model savings did its public benchmark establish?",
+          "gold": [
+            10,
+            17
+          ],
+          "selected": [
+            17,
+            131,
+            10
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 274,
+          "cache_response_bytes": 771,
+          "uncached_request_bytes": 201,
+          "uncached_response_bytes": 771,
+          "selected_evidence_utf8_bytes": 1179,
+          "accumulated_evidence_utf8_bytes": 12692
+        },
+        {
+          "group": "unanswerable",
+          "question": "How many unique independent paid subscribers bought these tools yesterday?",
+          "gold": [],
+          "selected": [
+            46,
+            79,
+            6
+          ],
+          "new_chunks": 2,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 254,
+          "cache_response_bytes": 331,
+          "uncached_request_bytes": 177,
+          "uncached_response_bytes": 362,
+          "selected_evidence_utf8_bytes": 330,
+          "accumulated_evidence_utf8_bytes": 12982
+        },
+        {
+          "group": "unanswerable",
+          "question": "What is the measured energy in joules saved per production model call by the reviewer example?",
+          "gold": [],
+          "selected": [
+            113,
+            59,
+            11
+          ],
+          "new_chunks": 3,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 270,
+          "cache_response_bytes": 781,
+          "uncached_request_bytes": 193,
+          "uncached_response_bytes": 781,
+          "selected_evidence_utf8_bytes": 1154,
+          "accumulated_evidence_utf8_bytes": 14136
+        }
+      ]
+    },
+    "5": {
+      "cached_cold_total": 24181,
+      "uncached_cold_total": 25962,
+      "cached_first_query": 6872,
+      "uncached_first_query": 6872,
+      "selected_coverage": 7,
+      "available_coverage": 7,
+      "later_selected_coverage": 5,
+      "later_available_coverage": 5,
+      "answerable_count": 16,
+      "unanswerable_controls": 2,
+      "selected_evidence_utf8_bytes": 25733,
+      "accumulated_evidence_utf8_bytes": 202606,
+      "unique_cache_chunks": 68,
+      "rows": [
+        {
+          "group": "initial",
+          "question": "How can I tell whether a browser demo is actually a callable tool API, and what does the resource inventory promise?",
+          "gold": [
+            7,
+            72
+          ],
+          "selected": [
+            72,
+            76,
+            7,
+            88,
+            62
+          ],
+          "new_chunks": 5,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 206,
+          "cache_response_bytes": 713,
+          "uncached_request_bytes": 206,
+          "uncached_response_bytes": 713,
+          "selected_evidence_utf8_bytes": 961,
+          "accumulated_evidence_utf8_bytes": 961
+        },
+        {
+          "group": "initial",
+          "question": "How do I stop a letter's crossbar starting early when the stem and bar are in one compound path?",
+          "gold": [
+            33,
+            37,
+            38
+          ],
+          "selected": [
+            32,
+            33,
+            31,
+            38,
+            58
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 202,
+          "cache_response_bytes": 953,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 953,
+          "selected_evidence_utf8_bytes": 1538,
+          "accumulated_evidence_utf8_bytes": 2499
+        },
+        {
+          "group": "initial",
+          "question": "What are the no-login starter integration steps and the motion-off and no-JavaScript alternatives?",
+          "gold": [
+            26,
+            28
+          ],
+          "selected": [
+            26,
+            52,
+            58,
+            53,
+            40
+          ],
+          "new_chunks": 4,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 211,
+          "cache_response_bytes": 917,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 1125,
+          "selected_evidence_utf8_bytes": 1904,
+          "accumulated_evidence_utf8_bytes": 3945
+        },
+        {
+          "group": "initial",
+          "question": "How can I verify the free library's discovery file and missing route without trusting status alone?",
+          "gold": [
+            66,
+            67,
+            68
+          ],
+          "selected": [
+            12,
+            81,
+            4,
+            74,
+            68
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 222,
+          "cache_response_bytes": 1197,
+          "uncached_request_bytes": 196,
+          "uncached_response_bytes": 1197,
+          "selected_evidence_utf8_bytes": 1956,
+          "accumulated_evidence_utf8_bytes": 5901
+        },
+        {
+          "group": "initial",
+          "question": "How can two possible reviewer states always agree pairwise without yielding a safe common reviewer?",
+          "gold": [
+            103
+          ],
+          "selected": [
+            102,
+            103,
+            104,
+            99,
+            46
+          ],
+          "new_chunks": 5,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 227,
+          "cache_response_bytes": 745,
+          "uncached_request_bytes": 190,
+          "uncached_response_bytes": 745,
+          "selected_evidence_utf8_bytes": 1136,
+          "accumulated_evidence_utf8_bytes": 7037
+        },
+        {
+          "group": "initial",
+          "question": "What should I score separately when an agent resumes work after a permission gets revoked?",
+          "gold": [
+            8,
+            9
+          ],
+          "selected": [
+            9,
+            1,
+            125,
+            95,
+            123
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 233,
+          "cache_response_bytes": 721,
+          "uncached_request_bytes": 188,
+          "uncached_response_bytes": 721,
+          "selected_evidence_utf8_bytes": 1020,
+          "accumulated_evidence_utf8_bytes": 8057
+        },
+        {
+          "group": "later",
+          "question": "Does the pen-lift fix alter coordinates, how many marked paths are there after the fix, and does this prove browser rendering?",
+          "gold": [
+            42,
+            48
+          ],
+          "selected": [
+            48,
+            36,
+            43,
+            41,
+            30
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 259,
+          "cache_response_bytes": 736,
+          "uncached_request_bytes": 208,
+          "uncached_response_bytes": 736,
+          "selected_evidence_utf8_bytes": 1045,
+          "accumulated_evidence_utf8_bytes": 9102
+        },
+        {
+          "group": "later",
+          "question": "For a 528-pixel panel and 800-pixel viewport, what distance and ink progress change when the scene grows from 150svh to 220svh?",
+          "gold": [
+            53,
+            54,
+            55
+          ],
+          "selected": [
+            54,
+            50,
+            53,
+            55,
+            51
+          ],
+          "new_chunks": 4,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 269,
+          "cache_response_bytes": 537,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 765,
+          "selected_evidence_utf8_bytes": 1081,
+          "accumulated_evidence_utf8_bytes": 9722
+        },
+        {
+          "group": "later",
+          "question": "What tests show that a real HTTP 200 may be valid yet older than the intended source, and how do I verify the exact release?",
+          "gold": [
+            81,
+            82,
+            86
+          ],
+          "selected": [
+            80,
+            81,
+            65,
+            78,
+            116
+          ],
+          "new_chunks": 4,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 277,
+          "cache_response_bytes": 670,
+          "uncached_request_bytes": 210,
+          "uncached_response_bytes": 824,
+          "selected_evidence_utf8_bytes": 1137,
+          "accumulated_evidence_utf8_bytes": 10588
+        },
+        {
+          "group": "later",
+          "question": "What must be kept from the participant to avoid contaminating an agent handoff evaluation, and what four malformed inventories were rejected?",
+          "gold": [
+            88,
+            89,
+            94
+          ],
+          "selected": [
+            94,
+            88,
+            123,
+            87,
+            19
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 296,
+          "cache_response_bytes": 673,
+          "uncached_request_bytes": 218,
+          "uncached_response_bytes": 863,
+          "selected_evidence_utf8_bytes": 1241,
+          "accumulated_evidence_utf8_bytes": 11452
+        },
+        {
+          "group": "later",
+          "question": "What does the independent rerun on smolagents establish, and was the change shipped?",
+          "gold": [
+            20
+          ],
+          "selected": [
+            20,
+            13,
+            18,
+            50,
+            52
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 261,
+          "cache_response_bytes": 1231,
+          "uncached_request_bytes": 181,
+          "uncached_response_bytes": 1491,
+          "selected_evidence_utf8_bytes": 2728,
+          "accumulated_evidence_utf8_bytes": 13685
+        },
+        {
+          "group": "later",
+          "question": "Under which conditions did the action-receipt checker pass synthetic cases, and what can't it prove?",
+          "gold": [
+            13
+          ],
+          "selected": [
+            13,
+            61,
+            34,
+            2,
+            93
+          ],
+          "new_chunks": 4,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 277,
+          "cache_response_bytes": 726,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 1263,
+          "selected_evidence_utf8_bytes": 2283,
+          "accumulated_evidence_utf8_bytes": 14757
+        },
+        {
+          "group": "later",
+          "question": "How many of the 32,767 finite reviewer families had pairwise agreement but an empty joint intersection, and why is this not an operational rate?",
+          "gold": [
+            106,
+            110,
+            113
+          ],
+          "selected": [
+            110,
+            99,
+            109,
+            106,
+            104
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 311,
+          "cache_response_bytes": 460,
+          "uncached_request_bytes": 219,
+          "uncached_response_bytes": 714,
+          "selected_evidence_utf8_bytes": 1105,
+          "accumulated_evidence_utf8_bytes": 15375
+        },
+        {
+          "group": "later",
+          "question": "What must be tested for a scroll animation's reduced-motion and keyboard behavior, and what is the public starter's no-script fallback?",
+          "gold": [
+            26,
+            58
+          ],
+          "selected": [
+            74,
+            52,
+            58,
+            26,
+            28
+          ],
+          "new_chunks": 1,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 311,
+          "cache_response_bytes": 665,
+          "uncached_request_bytes": 215,
+          "uncached_response_bytes": 1256,
+          "selected_evidence_utf8_bytes": 2242,
+          "accumulated_evidence_utf8_bytes": 16312
+        },
+        {
+          "group": "later",
+          "question": "For free tools, distinguish a usable citation from a mere mention, and distinguish a valid manifest from outside adoption.",
+          "gold": [
+            79,
+            96
+          ],
+          "selected": [
+            6,
+            3,
+            62,
+            81,
+            96
+          ],
+          "new_chunks": 3,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 291,
+          "cache_response_bytes": 421,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 616,
+          "selected_evidence_utf8_bytes": 777,
+          "accumulated_evidence_utf8_bytes": 16752
+        },
+        {
+          "group": "later",
+          "question": "What does ComputeProof require locally and what real-model savings did its public benchmark establish?",
+          "gold": [
+            10,
+            17
+          ],
+          "selected": [
+            17,
+            131,
+            10,
+            66,
+            74
+          ],
+          "new_chunks": 4,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 302,
+          "cache_response_bytes": 903,
+          "uncached_request_bytes": 201,
+          "uncached_response_bytes": 1066,
+          "selected_evidence_utf8_bytes": 1728,
+          "accumulated_evidence_utf8_bytes": 18143
+        },
+        {
+          "group": "unanswerable",
+          "question": "How many unique independent paid subscribers bought these tools yesterday?",
+          "gold": [],
+          "selected": [
+            46,
+            79,
+            6,
+            3,
+            64
+          ],
+          "new_chunks": 2,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 285,
+          "cache_response_bytes": 429,
+          "uncached_request_bytes": 176,
+          "uncached_response_bytes": 513,
+          "selected_evidence_utf8_bytes": 573,
+          "accumulated_evidence_utf8_bytes": 18582
+        },
+        {
+          "group": "unanswerable",
+          "question": "What is the measured energy in joules saved per production model call by the reviewer example?",
+          "gold": [],
+          "selected": [
+            113,
+            59,
+            11,
+            34,
+            87
+          ],
+          "new_chunks": 3,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 305,
+          "cache_response_bytes": 786,
+          "uncached_request_bytes": 192,
+          "uncached_response_bytes": 867,
+          "selected_evidence_utf8_bytes": 1278,
+          "accumulated_evidence_utf8_bytes": 19736
+        }
+      ]
+    },
+    "8": {
+      "cached_cold_total": 27668,
+      "uncached_cold_total": 36308,
+      "cached_first_query": 7345,
+      "uncached_first_query": 7345,
+      "selected_coverage": 11,
+      "available_coverage": 11,
+      "later_selected_coverage": 7,
+      "later_available_coverage": 7,
+      "answerable_count": 16,
+      "unanswerable_controls": 2,
+      "selected_evidence_utf8_bytes": 47157,
+      "accumulated_evidence_utf8_bytes": 302515,
+      "unique_cache_chunks": 82,
+      "rows": [
+        {
+          "group": "initial",
+          "question": "How can I tell whether a browser demo is actually a callable tool API, and what does the resource inventory promise?",
+          "gold": [
+            7,
+            72
+          ],
+          "selected": [
+            72,
+            76,
+            7,
+            88,
+            62,
+            19,
+            4,
+            64
+          ],
+          "new_chunks": 8,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 206,
+          "cache_response_bytes": 1186,
+          "uncached_request_bytes": 206,
+          "uncached_response_bytes": 1186,
+          "selected_evidence_utf8_bytes": 1915,
+          "accumulated_evidence_utf8_bytes": 1915
+        },
+        {
+          "group": "initial",
+          "question": "How do I stop a letter's crossbar starting early when the stem and bar are in one compound path?",
+          "gold": [
+            33,
+            37,
+            38
+          ],
+          "selected": [
+            32,
+            33,
+            31,
+            38,
+            58,
+            42,
+            40,
+            59
+          ],
+          "new_chunks": 8,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 207,
+          "cache_response_bytes": 1477,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 1477,
+          "selected_evidence_utf8_bytes": 2617,
+          "accumulated_evidence_utf8_bytes": 4532
+        },
+        {
+          "group": "initial",
+          "question": "What are the no-login starter integration steps and the motion-off and no-JavaScript alternatives?",
+          "gold": [
+            26,
+            28
+          ],
+          "selected": [
+            26,
+            52,
+            58,
+            53,
+            40,
+            61,
+            109,
+            28
+          ],
+          "new_chunks": 6,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 222,
+          "cache_response_bytes": 1306,
+          "uncached_request_bytes": 191,
+          "uncached_response_bytes": 1696,
+          "selected_evidence_utf8_bytes": 3127,
+          "accumulated_evidence_utf8_bytes": 6726
+        },
+        {
+          "group": "initial",
+          "question": "How can I verify the free library's discovery file and missing route without trusting status alone?",
+          "gold": [
+            66,
+            67,
+            68
+          ],
+          "selected": [
+            12,
+            81,
+            4,
+            74,
+            68,
+            78,
+            67,
+            95
+          ],
+          "new_chunks": 7,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 236,
+          "cache_response_bytes": 1297,
+          "uncached_request_bytes": 196,
+          "uncached_response_bytes": 1608,
+          "selected_evidence_utf8_bytes": 2837,
+          "accumulated_evidence_utf8_bytes": 8840
+        },
+        {
+          "group": "initial",
+          "question": "How can two possible reviewer states always agree pairwise without yielding a safe common reviewer?",
+          "gold": [
+            103
+          ],
+          "selected": [
+            102,
+            103,
+            104,
+            99,
+            46,
+            11,
+            36,
+            34
+          ],
+          "new_chunks": 8,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 243,
+          "cache_response_bytes": 1020,
+          "uncached_request_bytes": 190,
+          "uncached_response_bytes": 1020,
+          "selected_evidence_utf8_bytes": 1620,
+          "accumulated_evidence_utf8_bytes": 10460
+        },
+        {
+          "group": "initial",
+          "question": "What should I score separately when an agent resumes work after a permission gets revoked?",
+          "gold": [
+            8,
+            9
+          ],
+          "selected": [
+            9,
+            1,
+            125,
+            95,
+            123,
+            64,
+            8,
+            19
+          ],
+          "new_chunks": 5,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 256,
+          "cache_response_bytes": 1039,
+          "uncached_request_bytes": 188,
+          "uncached_response_bytes": 1187,
+          "selected_evidence_utf8_bytes": 1927,
+          "accumulated_evidence_utf8_bytes": 12122
+        },
+        {
+          "group": "later",
+          "question": "Does the pen-lift fix alter coordinates, how many marked paths are there after the fix, and does this prove browser rendering?",
+          "gold": [
+            42,
+            48
+          ],
+          "selected": [
+            48,
+            36,
+            43,
+            41,
+            30,
+            42,
+            28,
+            20
+          ],
+          "new_chunks": 5,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 280,
+          "cache_response_bytes": 1135,
+          "uncached_request_bytes": 209,
+          "uncached_response_bytes": 1747,
+          "selected_evidence_utf8_bytes": 3175,
+          "accumulated_evidence_utf8_bytes": 13942
+        },
+        {
+          "group": "later",
+          "question": "For a 528-pixel panel and 800-pixel viewport, what distance and ink progress change when the scene grows from 150svh to 220svh?",
+          "gold": [
+            53,
+            54,
+            55
+          ],
+          "selected": [
+            54,
+            50,
+            53,
+            55,
+            51,
+            40,
+            41,
+            56
+          ],
+          "new_chunks": 5,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 291,
+          "cache_response_bytes": 844,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 1467,
+          "selected_evidence_utf8_bytes": 2505,
+          "accumulated_evidence_utf8_bytes": 15119
+        },
+        {
+          "group": "later",
+          "question": "What tests show that a real HTTP 200 may be valid yet older than the intended source, and how do I verify the exact release?",
+          "gold": [
+            81,
+            82,
+            86
+          ],
+          "selected": [
+            80,
+            81,
+            65,
+            78,
+            116,
+            103,
+            86,
+            15
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 301,
+          "cache_response_bytes": 1544,
+          "uncached_request_bytes": 211,
+          "uncached_response_bytes": 2073,
+          "selected_evidence_utf8_bytes": 3774,
+          "accumulated_evidence_utf8_bytes": 17890
+        },
+        {
+          "group": "later",
+          "question": "What must be kept from the participant to avoid contaminating an agent handoff evaluation, and what four malformed inventories were rejected?",
+          "gold": [
+            88,
+            89,
+            94
+          ],
+          "selected": [
+            94,
+            88,
+            123,
+            87,
+            19,
+            128,
+            11,
+            115
+          ],
+          "new_chunks": 4,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 321,
+          "cache_response_bytes": 883,
+          "uncached_request_bytes": 219,
+          "uncached_response_bytes": 1306,
+          "selected_evidence_utf8_bytes": 2093,
+          "accumulated_evidence_utf8_bytes": 19165
+        },
+        {
+          "group": "later",
+          "question": "What does the independent rerun on smolagents establish, and was the change shipped?",
+          "gold": [
+            20
+          ],
+          "selected": [
+            20,
+            13,
+            18,
+            50,
+            52,
+            102,
+            11,
+            15
+          ],
+          "new_chunks": 2,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 287,
+          "cache_response_bytes": 849,
+          "uncached_request_bytes": 181,
+          "uncached_response_bytes": 2639,
+          "selected_evidence_utf8_bytes": 5340,
+          "accumulated_evidence_utf8_bytes": 20586
+        },
+        {
+          "group": "later",
+          "question": "Under which conditions did the action-receipt checker pass synthetic cases, and what can't it prove?",
+          "gold": [
+            13
+          ],
+          "selected": [
+            13,
+            61,
+            34,
+            2,
+            93,
+            89,
+            109,
+            9
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 303,
+          "cache_response_bytes": 855,
+          "uncached_request_bytes": 192,
+          "uncached_response_bytes": 1809,
+          "selected_evidence_utf8_bytes": 3422,
+          "accumulated_evidence_utf8_bytes": 21970
+        },
+        {
+          "group": "later",
+          "question": "How many of the 32,767 finite reviewer families had pairwise agreement but an empty joint intersection, and why is this not an operational rate?",
+          "gold": [
+            106,
+            110,
+            113
+          ],
+          "selected": [
+            110,
+            99,
+            109,
+            106,
+            104,
+            103,
+            113,
+            102
+          ],
+          "new_chunks": 3,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 335,
+          "cache_response_bytes": 687,
+          "uncached_request_bytes": 220,
+          "uncached_response_bytes": 1259,
+          "selected_evidence_utf8_bytes": 2260,
+          "accumulated_evidence_utf8_bytes": 22979
+        },
+        {
+          "group": "later",
+          "question": "What must be tested for a scroll animation's reduced-motion and keyboard behavior, and what is the public starter's no-script fallback?",
+          "gold": [
+            26,
+            58
+          ],
+          "selected": [
+            74,
+            52,
+            58,
+            26,
+            28,
+            61,
+            29,
+            42
+          ],
+          "new_chunks": 1,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 336,
+          "cache_response_bytes": 341,
+          "uncached_request_bytes": 216,
+          "uncached_response_bytes": 1652,
+          "selected_evidence_utf8_bytes": 3056,
+          "accumulated_evidence_utf8_bytes": 23274
+        },
+        {
+          "group": "later",
+          "question": "For free tools, distinguish a usable citation from a mere mention, and distinguish a valid manifest from outside adoption.",
+          "gold": [
+            79,
+            96
+          ],
+          "selected": [
+            6,
+            3,
+            62,
+            81,
+            96,
+            98,
+            104,
+            60
+          ],
+          "new_chunks": 5,
+          "selected_coverage": false,
+          "available_coverage": false,
+          "cache_request_bytes": 314,
+          "cache_response_bytes": 648,
+          "uncached_request_bytes": 194,
+          "uncached_response_bytes": 1065,
+          "selected_evidence_utf8_bytes": 1715,
+          "accumulated_evidence_utf8_bytes": 24212
+        },
+        {
+          "group": "later",
+          "question": "What does ComputeProof require locally and what real-model savings did its public benchmark establish?",
+          "gold": [
+            10,
+            17
+          ],
+          "selected": [
+            17,
+            131,
+            10,
+            66,
+            74,
+            119,
+            83,
+            79
+          ],
+          "new_chunks": 7,
+          "selected_coverage": true,
+          "available_coverage": true,
+          "cache_request_bytes": 330,
+          "cache_response_bytes": 1224,
+          "uncached_request_bytes": 202,
+          "uncached_response_bytes": 1380,
+          "selected_evidence_utf8_bytes": 2386,
+          "accumulated_evidence_utf8_bytes": 26261
+        },
+        {
+          "group": "unanswerable",
+          "question": "How many unique independent paid subscribers bought these tools yesterday?",
+          "gold": [],
+          "selected": [
+            46,
+            79,
+            6,
+            3,
+            64,
+            62,
+            20,
+            18
+          ],
+          "new_chunks": 0,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 315,
+          "cache_response_bytes": 132,
+          "uncached_request_bytes": 176,
+          "uncached_response_bytes": 1084,
+          "selected_evidence_utf8_bytes": 1661,
+          "accumulated_evidence_utf8_bytes": 26261
+        },
+        {
+          "group": "unanswerable",
+          "question": "What is the measured energy in joules saved per production model call by the reviewer example?",
+          "gold": [],
+          "selected": [
+            113,
+            59,
+            11,
+            34,
+            87,
+            54,
+            80,
+            102
+          ],
+          "new_chunks": 0,
+          "selected_coverage": null,
+          "available_coverage": null,
+          "cache_request_bytes": 333,
+          "cache_response_bytes": 132,
+          "uncached_request_bytes": 193,
+          "uncached_response_bytes": 1111,
+          "selected_evidence_utf8_bytes": 1727,
+          "accumulated_evidence_utf8_bytes": 26261
+        }
+      ]
+    }
+  },
+  "controls": {
+    "valid": true,
+    "changed": true,
+    "stale": true,
+    "duplicate_selected": true,
+    "unknown": true,
+    "missing": true,
+    "duplicate_evidence": true,
+    "valid_cache_reuse": true,
+    "altered_cache": true
+  },
+  "limits": "One self-authored set frozen before ranking; not independent or blind. Evidence IDs are hand labels, not validated actual answers. Unanswerable controls are not scored as successful by vacuous coverage; no abstention model. No actual wire traffic, token counts, costs, timing, authenticity, or prospective independent adoption. Full cached source and local lexical top-k have identical selected evidence coverage; local full source has all evidence available without remote queries. No fallback policy used."
+}
