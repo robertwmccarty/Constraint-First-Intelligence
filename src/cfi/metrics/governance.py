@@ -26,12 +26,19 @@ def clarification_resolution_rate(events: List[Dict[str, Any]]) -> float:
 
 def average_turns_to_resolve(events: List[Dict[str, Any]]) -> float:
     """
-    ATR = mean number of turns until clarification resolution.
+    ATR = mean known turn count for resolved clarification episodes.
+
+    The legacy 0.0 sentinel is returned when no resolved episode has a known
+    turn count; it is not evidence of measured instantaneous resolution.
     """
     turns = [
         e.get("turns")
         for e in events
-        if e.get("type") == "clarification" and e.get("turns") is not None
+        if (
+            e.get("type") == "clarification"
+            and e.get("resolved") is True
+            and e.get("turns") is not None
+        )
     ]
     if not turns:
         return 0.0

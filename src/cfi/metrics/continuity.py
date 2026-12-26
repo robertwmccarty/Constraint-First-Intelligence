@@ -20,10 +20,11 @@ def ledger_divergence(
     candidate_ledger: List[Dict[str, Any]],
 ) -> float:
     """
-    Fraction of ledger entries that differ.
+    Fraction of ordered ledger positions that differ, including missing or extra entries.
     """
     shared = min(len(baseline_ledger), len(candidate_ledger))
-    if shared == 0:
+    total = max(len(baseline_ledger), len(candidate_ledger))
+    if total == 0:
         return 0.0
 
     diffs = sum(
@@ -32,7 +33,7 @@ def ledger_divergence(
         if _hash(baseline_ledger[i]) != _hash(candidate_ledger[i])
     )
 
-    return diffs / shared
+    return (diffs + total - shared) / total
 
 
 def continuity_delta(
