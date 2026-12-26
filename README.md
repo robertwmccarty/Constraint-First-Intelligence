@@ -13,3 +13,5 @@ The default branch contains design notes and experiment fragments. The package l
 ## Related evidence
 
 [Agreement isn't always enough — LinkedAIS research diary](https://www.linkedais.com/evidence#diary-agreement-isnt-proof) describes a small synthetic reviewer-eligibility example: pairwise agreement need not imply a common acceptable reviewer across all constraints. It is a mathematical illustration, not a measured model-swap result or evidence that the proposed package is deployed. [Reproduce the enumeration and inspect its limitations](./reviewer-compatibility.md).
+
+- [Versioned memory transfer baseline](./versioned-transfer-baseline.md) — byte-exact reconstruction on a real source revision; 10.94% fewer gzipped bytes warm, 62.17% more cold. Includes reproducible source and raw measurements.

@@ -1,0 +1,46 @@
+{
+  "repo": "robertwmccarty/Constraint-First-Intelligence",
+  "prior": "f184d0373f6be9bcddcb399e71b8c5b80920982a",
+  "current": "783115190ee4ff84bc7da1c1d47fc761832401a3",
+  "file_hashes": {
+    "src/cfi/metrics/continuity.py": {
+      "prior": "75b39892e5035c7f613c4c1e94dd18d64b424caa20b6ac4bb832f8a3643441a9",
+      "current": "f1547861922e3fe986728abd5083ccb6fd56403f7c37ac8565f9bad6d70b9df4"
+    },
+    "src/cfi/metrics/governance.py": {
+      "prior": "b040ca76b1c29132a012279e6b38d144afbfa690d3907b365c4b7613444e5bde",
+      "current": "a3e3a94de2b75faa924fcbf5dc38ad5069784de6ed2381c7e4bdac7d153856f6"
+    },
+    "tests/test_metrics_baseline.py": {
+      "prior": "9ef77579e799151127c586baaac6427ae8de848221c0911b8b2795fdc4c0393d",
+      "current": "d96bf000ab86241c2d2f67ad85c9b06a14a9421265538309b39cadaf559670be"
+    }
+  },
+  "bytes": {
+    "full_json": 6405,
+    "delta_json": 4775,
+    "prior_json": 4000,
+    "full_gzip": 1792,
+    "delta_gzip": 1596,
+    "cold_prior_plus_delta_gzip": 2906
+  },
+  "fetch_ms": {
+    "src/cfi/metrics/continuity.py": {
+      "old_ms": 3189.73,
+      "new_ms": 2265.94
+    },
+    "src/cfi/metrics/governance.py": {
+      "old_ms": 1962.96,
+      "new_ms": 2142.86
+    },
+    "tests/test_metrics_baseline.py": {
+      "old_ms": 2418.54,
+      "new_ms": 2508.19
+    }
+  },
+  "api_ms": 3943.64,
+  "local_delta_materialize_ms": 13.89,
+  "local_full_decode_verify_ms": 1.43,
+  "exact_current_bytes_verified": 3,
+  "limitation": "Illustrative single actual code change; gzip of application payloads, not HTTP wire bytes, token count, latency benchmark, or evidence of independent use. Prior acquisition not free for cold receiver."
+}
