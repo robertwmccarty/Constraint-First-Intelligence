@@ -1,0 +1,199 @@
+{
+  "schema": "reviewer-compatibility-cases/v1",
+  "date": "2026-12-25",
+  "purpose": "Free fictional regression fixture for checking whether possible-state reviewer eligibility has a joint witness. For test authors, not a blind participant evaluation: expected results are public.",
+  "source": "https://github.com/robertwmccarty/Constraint-First-Intelligence/blob/main/reviewer-compatibility.md",
+  "reviewer_universe": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "rules": [
+    "Every possible state supplies a nonempty set of currently allowed reviewers from the declared universe. Distinct sets represent the enumerated family; duplicate sets, unknown reviewers and empty input are rejected for this fixture.",
+    "Compute pairwise intersection and intersection over every state. A singleton family passes the pairwise condition vacuously.",
+    "ELIGIBLE_SET means a common reviewer exists under the stated hypothetical constraints. It is not permission to execute, assign or contact anyone. HOLD means no common witness exists. REJECT_INPUT means invalid input under this fixture's specified domain.",
+    "Evidence withdrawal may restore a previously ruled-out possible state; recompute eligibility. Never retain an old authorization solely because pairwise compatibility still holds."
+  ],
+  "limits": "Synthetic finite set cases; no real review permissions, model-swap performance, production incidence, independent adoption or compression savings are measured.",
+  "cases": [
+    {
+      "id": "singleton",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": true,
+        "jointly_allowed": [
+          "A",
+          "B"
+        ],
+        "decision": "ELIGIBLE_SET"
+      }
+    },
+    {
+      "id": "common-witness",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": true,
+        "jointly_allowed": [
+          "B"
+        ],
+        "decision": "ELIGIBLE_SET"
+      }
+    },
+    {
+      "id": "pairwise-trap",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": true,
+        "jointly_allowed": [],
+        "decision": "HOLD"
+      }
+    },
+    {
+      "id": "disjoint",
+      "possible_states": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": false,
+        "jointly_allowed": [],
+        "decision": "HOLD"
+      }
+    },
+    {
+      "id": "after-supported-narrowing",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": true,
+        "jointly_allowed": [
+          "B"
+        ],
+        "decision": "ELIGIBLE_SET"
+      },
+      "transition": {
+        "previous_case": "pairwise-trap",
+        "assumption": "Independent evidence rules out state [A,C].",
+        "expected_change": "HOLD to ELIGIBLE_SET"
+      }
+    },
+    {
+      "id": "after-evidence-withdrawal",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "expected": {
+        "pairwise_ok": true,
+        "jointly_allowed": [],
+        "decision": "HOLD"
+      },
+      "transition": {
+        "previous_case": "after-supported-narrowing",
+        "assumption": "That independent evidence is withdrawn; [A,C] is possible again.",
+        "expected_change": "ELIGIBLE_SET to HOLD"
+      }
+    },
+    {
+      "id": "empty-family-outside-domain",
+      "possible_states": [],
+      "expected": {
+        "decision": "REJECT_INPUT"
+      }
+    },
+    {
+      "id": "empty-set-outside-domain",
+      "possible_states": [
+        [
+          "A"
+        ],
+        []
+      ],
+      "expected": {
+        "decision": "REJECT_INPUT"
+      }
+    },
+    {
+      "id": "unknown-reviewer-outside-domain",
+      "possible_states": [
+        [
+          "A",
+          "Z"
+        ]
+      ],
+      "expected": {
+        "decision": "REJECT_INPUT"
+      }
+    },
+    {
+      "id": "duplicate-state-outside-domain",
+      "possible_states": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ],
+      "expected": {
+        "decision": "REJECT_INPUT"
+      }
+    }
+  ]
+}
