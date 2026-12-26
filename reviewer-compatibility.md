@@ -8,6 +8,8 @@ Suppose an operator must choose one independent, authorized reviewer, but the re
 
 No. With reviewers A, B and C, take three possible states whose allowed sets are {A,B}, {B,C} and {A,C}. Every pair intersects, yet no reviewer belongs to all three. A valid assignment therefore requires either a nonempty joint intersection, or additional evidence that rules out one or more possible states. An empty intersection is not authorization to act.
 
+**Try the free regression fixture:** [ten machine-readable fictional test cases](./reviewer-compatibility-cases.json) cover a common reviewer, pairwise-only agreement, evidence narrowing and withdrawal, and invalid inputs. The expected decisions are included for test authors; this is not a blind evaluation or authorization to act. In the withdrawal case, pairwise agreement remains true even as the valid joint reviewer set becomes empty.
+
 ## Exhaustive illustration
 
 For four abstract reviewers there are 15 nonempty allowed sets, hence 2^15 - 1 = 32,767 nonempty families of distinct allowed sets. Encode each set by a nonzero four-bit mask. For each family, compare pairwise nonempty intersections with the intersection over the whole family.
