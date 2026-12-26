@@ -1,0 +1,70 @@
+{
+  "archive_sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+  "dev_sha256": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+  "eligible_papers": 252,
+  "eligible_questions": 621,
+  "excluded": {
+    "all_unanswerable": 60,
+    "disagreement_answerability": 75,
+    "figure_or_table": 142,
+    "missing_evidence": 38,
+    "nonunique_or_unmapped_text": 69
+  },
+  "papers_total": 281,
+  "policies": {
+    "1": {
+      "available_all": 58,
+      "available_any": 78,
+      "cache_cheaper_and_all_questions_any_evidence": 9,
+      "cache_cheaper_papers": 252,
+      "cached_bytes": 822791,
+      "papers": 252,
+      "questions": 621,
+      "selected_all": 52,
+      "selected_any": 67,
+      "uncached_bytes": 836557,
+      "whole_cached_once_bytes": 2042054
+    },
+    "3": {
+      "available_all": 175,
+      "available_any": 215,
+      "cache_cheaper_and_all_questions_any_evidence": 34,
+      "cache_cheaper_papers": 239,
+      "cached_bytes": 1096725,
+      "papers": 252,
+      "questions": 621,
+      "selected_all": 144,
+      "selected_any": 181,
+      "uncached_bytes": 1172167,
+      "whole_cached_once_bytes": 2042054
+    },
+    "5": {
+      "available_all": 254,
+      "available_any": 308,
+      "cache_cheaper_and_all_questions_any_evidence": 55,
+      "cache_cheaper_papers": 218,
+      "cached_bytes": 1323154,
+      "papers": 252,
+      "questions": 621,
+      "selected_all": 211,
+      "selected_any": 263,
+      "uncached_bytes": 1487621,
+      "whole_cached_once_bytes": 2042054
+    },
+    "8": {
+      "available_all": 329,
+      "available_any": 390,
+      "cache_cheaper_and_all_questions_any_evidence": 72,
+      "cache_cheaper_papers": 186,
+      "cached_bytes": 1604953,
+      "papers": 252,
+      "questions": 621,
+      "selected_all": 280,
+      "selected_any": 345,
+      "uncached_bytes": 1943896,
+      "whole_cached_once_bytes": 2042054
+    }
+  },
+  "questions_total": 1005,
+  "source_url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz"
+}
