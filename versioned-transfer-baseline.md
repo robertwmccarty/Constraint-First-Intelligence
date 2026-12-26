@@ -25,3 +25,20 @@ If the receiver has independently verified the exact prior version, a compact up
 The next comparison should include plain full-state compression, versioned deltas, and a source-linked evidence index, with separately frozen future questions, accuracy/abstentions, retrieval and verification cost. The recorded local decode times used asymmetric I/O and do not support a speed claim.
 
 See also [the public evidence and verification guide](https://www.linkedais.com/guides/verify-ai-engineering-claim) for checking the underlying claims rather than relying on a green result label.
+
+## Follow-up: six consecutive real revisions (2026-12-26)
+
+A one-change example is not a distribution of workloads. We repeated exact reconstruction for six consecutive first-parent changes ending at the original pinned revision, including two newly added files and four changes with an existing base (eight changed files in total). Four intentionally stale bases were rejected before application. All eight reconstructed files matched public source bytes.
+
+| Policy | Aggregate application bytes |
+|---|---:|
+| Full current files, gzip | 8,008 |
+| Ordinary delta envelopes, all warm, no negotiation | 6,912 |
+| Choose smaller full/delta on exact-base hits, charge a 75-byte request on every warm transfer | 7,273 |
+| Send full on all misses, charge a 13-byte request per transfer | 8,086 |
+
+Even with all exact bases available, negotiated transfer was smaller on only **three of six changes**. Aggregated savings were **9.18% warm** and the all-cold case cost **0.97% extra**. If one assumes the same exact-base hit probability across these six changes, the modeled break-even is about 9.6% before other overhead. That is an arithmetic scenario, not an observed cache hit rate.
+
+The test explicitly charges the bytes of a simple JSON request carrying a 64-character manifest digest on a hit or `null` on a miss. A receiver without the exact prior gets full state, and a warm receiver can also choose full state when smaller. This is modeled application framing, not an implemented network protocol, HTTP wire measurement, latency or model-token benchmark. It does not charge the cost of maintaining, hashing, storing or verifying the prior in a real system, and six changes in one project do not establish general savings.
+
+[Follow-up reproduction script](./versioned-transfer-series.py) · [Per-revision results](./versioned-transfer-series.json). Same Python/system-patch requirements; exact pinned public commits only. This result narrows the baseline before testing retained answers to unforeseen questions.

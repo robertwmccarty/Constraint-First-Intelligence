@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "rev": "5145b2b613410dc6159985e8d9ab0f0f8e98f55b",
+      "base": "c8c48db27a41c9d96505ceb9c967aebfb892a70f",
+      "modified": 1,
+      "added": 0,
+      "full_gzip": 723,
+      "delta_gzip": 725,
+      "base_gzip": 516,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 798,
+      "cold_net": 736,
+      "stale_rejected": true,
+      "exact_files": 1
+    },
+    {
+      "rev": "1b5d8167c15abe4a96558b7e09c1807c8639fd35",
+      "base": "5145b2b613410dc6159985e8d9ab0f0f8e98f55b",
+      "modified": 0,
+      "added": 1,
+      "full_gzip": 1579,
+      "delta_gzip": 1623,
+      "base_gzip": 0,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 1654,
+      "cold_net": 1592,
+      "stale_rejected": false,
+      "exact_files": 1
+    },
+    {
+      "rev": "af05f6c3530129ce45fa9de72a454744a29eb264",
+      "base": "1b5d8167c15abe4a96558b7e09c1807c8639fd35",
+      "modified": 1,
+      "added": 0,
+      "full_gzip": 762,
+      "delta_gzip": 652,
+      "base_gzip": 725,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 727,
+      "cold_net": 775,
+      "stale_rejected": true,
+      "exact_files": 1
+    },
+    {
+      "rev": "53395b2ed852b3c7670852822708444538037a5e",
+      "base": "af05f6c3530129ce45fa9de72a454744a29eb264",
+      "modified": 0,
+      "added": 1,
+      "full_gzip": 1368,
+      "delta_gzip": 1411,
+      "base_gzip": 0,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 1443,
+      "cold_net": 1381,
+      "stale_rejected": false,
+      "exact_files": 1
+    },
+    {
+      "rev": "f184d0373f6be9bcddcb399e71b8c5b80920982a",
+      "base": "53395b2ed852b3c7670852822708444538037a5e",
+      "modified": 1,
+      "added": 0,
+      "full_gzip": 1784,
+      "delta_gzip": 905,
+      "base_gzip": 1578,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 980,
+      "cold_net": 1797,
+      "stale_rejected": true,
+      "exact_files": 1
+    },
+    {
+      "rev": "783115190ee4ff84bc7da1c1d47fc761832401a3",
+      "base": "f184d0373f6be9bcddcb399e71b8c5b80920982a",
+      "modified": 3,
+      "added": 0,
+      "full_gzip": 1792,
+      "delta_gzip": 1596,
+      "base_gzip": 1310,
+      "warm_negotiation_request_bytes": 75,
+      "cold_negotiation_request_bytes": 13,
+      "warm_net": 1671,
+      "cold_net": 1805,
+      "stale_rejected": true,
+      "exact_files": 3
+    }
+  ],
+  "summary": {
+    "full_gzip": 8008,
+    "delta_gzip": 6912,
+    "base_gzip": 4129,
+    "warm_net": 7273,
+    "cold_net": 8086,
+    "exact_files": 8
+  }
+}
