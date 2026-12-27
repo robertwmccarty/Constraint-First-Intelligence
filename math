@@ -186,3 +186,36 @@ Deep scan checks prospective repairs:
 even if currently I_s(y,\mathcal C)=1 or not evaluated.
 
 If true, the repair path is rejected or forced to T1_DELETE, depending on your spec.
+
+
+⸻
+
+9) Definition checks and limits (2026-12-26)
+
+The above is a historical design sketch. The following exact finite counterexamples clarify its formal claims; they are not a deployed projector, a proof of model continuity, or a measurement of inference cost.
+
+9.1 Compliance: nonnegative weights alone are insufficient.
+Take w=(1,0), v=(0,1). The violation score is zero although the second invariant fails. The stated equivalence requires all mandatory weights to be strictly positive (for all possible violation vectors), or an explicit conjunction of mandatory predicates independent of the score. Use a separate unknown/error state for unevaluated partial predicates; no missing predicate should become a passed predicate merely because it has no numeric score.
+
+9.2 Blocking explanation versus an unsatisfiable constraint set.
+In section 2, “at least one member of M fails at y” means M ∩ Block(y) is nonempty, not M ⊆ Block(y). With two predicates, one passing and one failing, M containing both intersects the blocking set but is not its subset. A minimal explanation of noncompliance of a fixed candidate is a failing singleton under this definition. A genuine minimal unsatisfiable subset relative to an admissible candidate domain D requires that NO y in D satisfies all members of M, and that every proper subset is satisfiable. Do not infer global infeasibility from one failed candidate.
+
+9.3 Strictly improving repair versus arbitrary reachability.
+Let A→B→C be the only repair path, with scores 2,2,0 respectively. An allowed repair reaches compliance, but no strictly decreasing path reaches it from A. Therefore the closure optimization in section 4 is not equivalent to the monotone-path definition unless the closure is restricted to paths satisfying that monotonicity and the same repair budget. If several compliant states are reachable, minimizing their violation scores alone cannot identify the “best” one; use a separately specified quality objective and tie rule.
+
+9.4 Smaller support does not imply smaller realized Shannon entropy.
+A distribution over three actions p=(0.90,0.05,0.05) has entropy approximately 0.568996 bits. Reject the dominant action and condition on the remaining two, q=(0.5,0.5); entropy is now 1 bit although the support shrank from three to two. The maximum possible entropy log2(|support|) is not the same as actual entropy. Restriction can reduce the former while increasing the latter. None of these quantities alone establishes correctness, safety, or saved compute.
+
+Reproduce with Python 3 (standard library):
+
+    import math
+    w, v = (1, 0), (0, 1)
+    assert sum(a*b for a,b in zip(w,v)) == 0 and any(v)
+    M, block = {0,1}, {1}
+    assert M & block and not M <= block
+    scores = [2,2,0]
+    assert scores[-1] == 0 and not all(b<a for a,b in zip(scores,scores[1:]))
+    H = lambda p: -sum(x*math.log2(x) for x in p if x)
+    assert H((.90,.05,.05)) < H((.5,.5))
+
+These checks distinguish a desired policy from a verified implementation. For empirical evaluations, report absolute decision correctness against an independent reference, agreement separately, and both false acceptance and false rejection denominators. A matching hash establishes equality of the committed serialization, not semantic adequacy; hash bit distance is not meaningful semantic drift. Use a structured comparison for the latter and test the complete source obligations independently.
