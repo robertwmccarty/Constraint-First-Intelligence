@@ -24,3 +24,19 @@ Full local copy once: 2,042,054 modeled compressed bytes. At k=8 the cache uses 
 Use Python 3 standard library only. Download the exact original public archive, not an executable dataset loader, from https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz and place it alongside measure.py. SHA-256: `a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a`. The script reads the exact JSON member without extracting the archive and verifies its archive digest. Run `python3 measure.py`. It generates per-question and per-paper data in results.json (not included here), SHA-256 `904978762ea798ad7b8f3cef9e2a8a93cdca8e0a8dea1ae2c294d8f0b22002ff` on the tested Python/gzip runtime. Both runs including PYTHONHASHSEED=42 matched. The checked aggregate is summary.json. The source corpus and annotation text are not redistributed here; see [Ai2's dataset card and license](https://huggingface.co/datasets/allenai/qasper).
 
 Next: compare actual answer, citation and abstention quality against full local context at matched model/prompt conditions. No deployment recommendation until that is done.
+
+
+## Follow-up: BM25 is a stronger lexical baseline (Dec. 26, 2026, Eastern)
+
+Replacing the earlier IDF-overlap score with fixed BM25 (k1=1.2, b=0.75, same token filtering; paragraph token counts rather than distinct-token length) changes only ranking. The same ordered 621 questions, gold evidence sets, cache accounting and full-copy comparator are retained. No tuning on labels. This is a paired development-set comparison, not a held-out model trial.
+
+| k | Earlier available any → BM25 | BM25 available all | BM25 cached bytes | BM25 uncached bytes | Earlier losses / new gains |
+|---:|---:|---:|---:|---:|---:|
+|1|78 → 111|83|856,523|875,688|8 / 41|
+|3|215 → 245|197|1,144,632|1,247,779|19 / 49|
+|5|308 → 335|273|1,375,137|1,578,497|19 / 46|
+|8|390 → 408|342|1,645,274|2,050,774|13 / 31|
+
+At k=8, evidence availability increases by 18 questions (2.9 percentage points) while cached bytes rise by 40,321 (2.5%). The BM25 cache is still 19.4% smaller than the full local copy (2,042,054 bytes); 213 of 621 questions still lack any complete annotated evidence set. Only 77/252 paper sessions are both cheaper and fully covered, versus 72/252 before. Improvements are not universal: thirteen formerly covered questions become misses. **More effective retrieval does not establish equivalent answers or intelligence.** No model calls, measured network or billing, or outside adoption were involved.
+
+Reproduce with the same archive: run [`measure-bm25.py`](./measure-bm25.py) beside the original `measure.py`. It writes `bm25-results.json` rather than overwriting the baseline results. Repeated runs with default and alternate hash seed produced identical result SHA-256 `f07c58ad64c726b1d503d814baf79cd1b42d5459f85e19c0d45f67c4dfdc21e6`. The script prints the aggregate. For an improvement claim, compare against both lexical rankers and full local state; preserve answer and citation accuracy with explicit abstention under matched model conditions before claiming a cost win.
