@@ -8,7 +8,17 @@ Research notes on whether a system can preserve specified constraints when its u
 - [Validation ladder](./validation) describes the evidence needed to support progressively stronger claims.
 - [Model-swap experiment](./xmod) sketches a continuity test.
 
-The default branch contains design notes and experiment fragments. The package layout described in the notes is proposed. Reproducing the experiments requires assembling the implementation and tests.
+The mathematical formulation, model-swap package layout and validation ladder are proposals; the separate measurement scripts below are runnable. No model-swap continuity or new compression algorithm is established.
+
+## Try a real memory-transfer experiment
+
+**Question:** If an agent already has an exact previous version, does sending only a change cost less than sending the full current state?
+
+1. [Inspect or save the pinned Python reproduction script](https://github.com/robertwmccarty/Constraint-First-Intelligence/blob/bfd545bfa8218c78d17daa607440d700770610cb/versioned-transfer-baseline.py). It uses Python 3, system `patch`, and read-only public GitHub requests; no packages, API key or model calls.
+2. In a fresh directory with that file, run `python3 versioned-transfer-baseline.py`.
+3. Check `exact_current_bytes_verified: 3` and the three modeled gzip byte counts: **1,792** full, **1,596** delta when warm, **2,906** for prior plus delta when cold (compression runtimes may differ). The reconstructed bytes must match exactly. A cheaper warm transfer can be more expensive when the receiver has to acquire the base.
+
+[Read the method, source and six-change follow-up](./versioned-transfer-baseline.md) or [test evidence availability on independently annotated QASPER data](./experiments/qasper-evidence-cache-2026-12-26/). The latter tests evidence coverage versus modeled bytes, not answer accuracy or model billing. No independent user adoption is claimed.
 
 ## Related evidence
 
