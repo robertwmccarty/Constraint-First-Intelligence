@@ -40,3 +40,18 @@ Replacing the earlier IDF-overlap score with fixed BM25 (k1=1.2, b=0.75, same to
 At k=8, evidence availability increases by 18 questions (2.9 percentage points) while cached bytes rise by 40,321 (2.5%). The BM25 cache is still 19.4% smaller than the full local copy (2,042,054 bytes); 213 of 621 questions still lack any complete annotated evidence set. Only 77/252 paper sessions are both cheaper and fully covered, versus 72/252 before. Improvements are not universal: thirteen formerly covered questions become misses. **More effective retrieval does not establish equivalent answers or intelligence.** No model calls, measured network or billing, or outside adoption were involved.
 
 Reproduce with the same archive: run [`measure-bm25.py`](./measure-bm25.py) beside the original `measure.py`. It writes `bm25-results.json` rather than overwriting the baseline results. Repeated runs with default and alternate hash seed produced identical result SHA-256 `f07c58ad64c726b1d503d814baf79cd1b42d5459f85e19c0d45f67c4dfdc21e6`. The script prints the aggregate. For an improvement claim, compare against both lexical rankers and full local state; preserve answer and citation accuracy with explicit abstention under matched model conditions before claiming a cost win.
+
+## Question-blind controls (Dec. 27, 2026)
+
+A retrieval system should outperform shortcuts that ignore the question. On the identical 621 eligible questions in 252 papers, compare three fixed, question-independent sets of at most eight paragraphs (the abstract is paragraph zero) with the prior BM25 cache. Each fixed set remains constant across a paper session. The random set uses a deterministic, paper-ID-derived seed, not question content or labels. All byte accounting is unchanged, including manifest and repeated request costs.
+
+| Policy | Selected any/621 | Available any/621 | Available all/621 | Cached bytes | Cheaper and fully covered paper sessions/252 |
+|---|---:|---:|---:|---:|---:|
+| First eight |171|171|123|1,207,087|36|
+| Last eight |110|110|86|1,129,568|16|
+| Seeded random eight |118|118|86|1,130,639|19|
+| BM25 eight |365|408|342|1,645,274|77|
+
+The first-eight shortcut alone retains complete evidence for 27.5% of these questions. BM25's per-question selection covers 365/621 (58.8%) versus 171/621; accumulation across the prescribed paper session raises it to 408/621 (65.7%). BM25 uses more modeled compressed bytes than the shortcuts but remains below the full-state 2,042,054-byte comparator. These are observed **evidence availability** results on the same development cohort, not independent model performance, answer accuracy or measured cost. Random here is one deterministic control, not an estimate over repeated draws. No rule was tuned using the answer keys. The next experiment still requires actual independently scored answers and abstention.
+
+Run `python3 measure-bm25.py` as above, then `python3 position-control.py qasper-train-dev-v0.3.tgz bm25-results.json`. The new script verifies both input SHA-256 digests, unique question IDs, and each reconstructed gold evidence set, and reproduces the previous BM25 counts and bytes before reporting the comparisons. The [aggregate output](./position-control-summary.json) matched across two runs on Python 3.12.16 (default and PYTHONHASHSEED=42). No corpus or per-question text is republished.

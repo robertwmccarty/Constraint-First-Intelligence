@@ -1,0 +1,46 @@
+{
+  "first8": {
+    "questions": 621,
+    "selected_any": 171,
+    "available_any": 171,
+    "selected_all": 123,
+    "available_all": 123,
+    "papers": 252,
+    "cached_bytes": 1207087,
+    "whole_cached_once_bytes": 2042054,
+    "cheaper_and_all_questions_any_evidence": 36
+  },
+  "last8": {
+    "questions": 621,
+    "selected_any": 110,
+    "available_any": 110,
+    "selected_all": 86,
+    "available_all": 86,
+    "papers": 252,
+    "cached_bytes": 1129568,
+    "whole_cached_once_bytes": 2042054,
+    "cheaper_and_all_questions_any_evidence": 16
+  },
+  "random8": {
+    "questions": 621,
+    "selected_any": 118,
+    "available_any": 118,
+    "selected_all": 86,
+    "available_all": 86,
+    "papers": 252,
+    "cached_bytes": 1130639,
+    "whole_cached_once_bytes": 2042054,
+    "cheaper_and_all_questions_any_evidence": 19
+  },
+  "bm25": {
+    "questions": 621,
+    "selected_any": 365,
+    "available_any": 408,
+    "selected_all": 298,
+    "available_all": 342,
+    "papers": 252,
+    "cached_bytes": 1645274,
+    "whole_cached_once_bytes": 2042054,
+    "cheaper_and_all_questions_any_evidence": 77
+  }
+}
