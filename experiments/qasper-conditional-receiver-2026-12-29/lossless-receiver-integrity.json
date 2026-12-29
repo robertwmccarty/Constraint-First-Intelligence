@@ -1,0 +1,59 @@
+{
+  "stale_cache_rejected": 1124,
+  "missing_cache_rejected": 1124,
+  "scope": "Measured UTF-8 transport bytes for pinned native source paragraphs; complete ordered source-union reconstruction verified; packet carries actual receiver cache, payload and conditional dictionary SHA-256 digests, one format byte. Ordinary DEFLATE dictionary vs ordinary DEFLATE exact-dedup baseline. Receiver cache already present and verified; no claim of LLM intelligence or novelty. Zero positional overlap is not zero semantic mutual information. SHA-256 framing accounted; transport/protocol overhead beyond digest excluded; no latency/API cost. Cold fallback counted separately.",
+  "summary": [
+    {
+      "overlap_target": 0,
+      "papers": 281,
+      "baseline_bytes": 1261306,
+      "conditional_bytes": 1079544,
+      "net_reduction_pct": 14.411,
+      "wins": 281,
+      "ties": 0,
+      "losses": 0,
+      "mean_receiver_bytes": 11561,
+      "mean_cold_attempt_bytes": 11853,
+      "mean_direct_full_bytes": 8011
+    },
+    {
+      "overlap_target": 0.2,
+      "papers": 281,
+      "baseline_bytes": 1070511,
+      "conditional_bytes": 893475,
+      "net_reduction_pct": 16.538,
+      "wins": 281,
+      "ties": 0,
+      "losses": 0,
+      "mean_receiver_bytes": 13678,
+      "mean_cold_attempt_bytes": 11191,
+      "mean_direct_full_bytes": 8011
+    },
+    {
+      "overlap_target": 0.5,
+      "papers": 281,
+      "baseline_bytes": 769089,
+      "conditional_bytes": 613188,
+      "net_reduction_pct": 20.271,
+      "wins": 281,
+      "ties": 0,
+      "losses": 0,
+      "mean_receiver_bytes": 16921,
+      "mean_cold_attempt_bytes": 10193,
+      "mean_direct_full_bytes": 8011
+    },
+    {
+      "overlap_target": 0.8,
+      "papers": 281,
+      "baseline_bytes": 395340,
+      "conditional_bytes": 297785,
+      "net_reduction_pct": 24.676,
+      "wins": 278,
+      "ties": 0,
+      "losses": 3,
+      "mean_receiver_bytes": 20631,
+      "mean_cold_attempt_bytes": 9071,
+      "mean_direct_full_bytes": 8011
+    }
+  ]
+}

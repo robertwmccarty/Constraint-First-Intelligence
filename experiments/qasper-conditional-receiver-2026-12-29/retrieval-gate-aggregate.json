@@ -1,0 +1,650 @@
+{
+  "revision": "06806e4608976fc2fac0a090ac425d5b2b29caf4",
+  "dataset_sha256": "089781b91c337d348dd9e8b57cc8adc100ed2d9cab84a6127402bcccf1559222",
+  "papers_common_K5_cohort": 71,
+  "excluded_no_complete_exact_text_evidence": 67,
+  "eligible_questions": 288,
+  "scope": "Exact full-paragraph evidence coverage, not answer accuracy; excludes annotations lacking fully exact paragraph matches; no model inference/tokenizer. Byte ledger counts serialized source representation + UTF-8 question and selected context; B server-side retrieval index not counted as transferred, C/D charge representation upfront; not measured cost. D_query_only isolating quality loss/benefit at equal query context only. K20/50 impossible on this validation split. No conflict injections or missing-clue tests yet.",
+  "summary": [
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 2,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 17,
+      "complete_gold_evidence": 2,
+      "mean_setup_bytes": 17058.3
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 120,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 272,
+      "complete_gold_evidence": 121,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 108,
+      "mean_setup_bytes": 17058.3
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 120,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 2,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 13,
+      "complete_gold_evidence": 2,
+      "mean_setup_bytes": 18040.3
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 134,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 272,
+      "complete_gold_evidence": 121,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 282,
+      "complete_gold_evidence": 113,
+      "mean_setup_bytes": 18040.3
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 134,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 2,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 9,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 19918.2
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 153,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 272,
+      "complete_gold_evidence": 121,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 277,
+      "complete_gold_evidence": 118,
+      "mean_setup_bytes": 19918.2
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 153,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 2,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 2,
+      "complete_gold_evidence": 1,
+      "mean_setup_bytes": 22101.2
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 179,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 198,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 272,
+      "complete_gold_evidence": 121,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 272,
+      "complete_gold_evidence": 124,
+      "mean_setup_bytes": 22101.2
+    },
+    {
+      "cap_bytes": 8000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 179,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 79,
+      "complete_gold_evidence": 23,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 147,
+      "complete_gold_evidence": 60,
+      "mean_setup_bytes": 17058.3
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 145,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 222,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 139,
+      "mean_setup_bytes": 17058.3
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 145,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 79,
+      "complete_gold_evidence": 23,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 128,
+      "complete_gold_evidence": 59,
+      "mean_setup_bytes": 18040.3
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 164,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 222,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 151,
+      "mean_setup_bytes": 18040.3
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.2,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 164,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 79,
+      "complete_gold_evidence": 23,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 109,
+      "complete_gold_evidence": 50,
+      "mean_setup_bytes": 19918.2
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 189,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 222,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 176,
+      "mean_setup_bytes": 19918.2
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.5,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 189,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "C",
+      "n": 288,
+      "feasible": 79,
+      "complete_gold_evidence": 23,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "D",
+      "n": 288,
+      "feasible": 99,
+      "complete_gold_evidence": 38,
+      "mean_setup_bytes": 22101.2
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 1,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 226,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "B",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 246,
+      "mean_setup_bytes": 0
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "C",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 222,
+      "mean_setup_bytes": 24016.7
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "D",
+      "n": 288,
+      "feasible": 284,
+      "complete_gold_evidence": 204,
+      "mean_setup_bytes": 22101.2
+    },
+    {
+      "cap_bytes": 16000,
+      "overlap_target": 0.8,
+      "k": 5,
+      "method": "D_query_only",
+      "n": 288,
+      "feasible": 288,
+      "complete_gold_evidence": 226,
+      "mean_setup_bytes": 0
+    }
+  ]
+}

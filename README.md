@@ -31,3 +31,5 @@ The mathematical formulation, model-swap package layout and validation ladder ar
 - [Version-aware evidence cache versus local retrieval](./experiments/evidence-cache-2026-12-26/) — six pinned public documents and frozen self-authored questions; cache reduces some retransmission but loses to full local state over the tested session.
 
 - [Independent human-evidence cache benchmark (QASPER v0.3)](./experiments/qasper-evidence-cache-2026-12-26/) — 621 text-evidence questions; fewer modeled bytes but substantial evidence loss, not equal answer accuracy.
+
+- [Frozen evidence and receiver-side compression (QASPER, Dec. 29)](./experiments/qasper-conditional-receiver-2026-12-29/) — selective evidence encoding lost to strong retrieval in a matched byte-budget control; ordinary lossless dictionary conditioning saved up to 24.7% with 1,124 exact full-source replays and stale/missing-cache rejection. Reproducible scripts, data pin and caveats; not intelligence or model-cost gains.
