@@ -19,6 +19,17 @@ Sources: [AllenAI QASPER](https://huggingface.co/datasets/allenai/qasper), [vali
 
 Requires Python 3 and `pyarrow`; no API keys. Install dependencies only into an environment you control.
 
+For a first-time reproduction, use a fresh local checkout of the exact source revision used for this published experiment. The scripts look for the dataset beside themselves and write the result files into that same directory; use a disposable checkout rather than overwriting your own evidence.
+
+```sh
+git clone https://github.com/robertwmccarty/Constraint-First-Intelligence.git cfi-qasper-reproduction
+cd cfi-qasper-reproduction
+git checkout --detach 1f3b0381b499f3976a4dedb22c1d8cea3f551470
+cd experiments/qasper-conditional-receiver-2026-12-29
+```
+
+Inspect the three scripts before running the following commands in that directory. The checkout contains the original aggregate JSON reports for comparison; after running, inspect `git diff -- gold-audit.json retrieval-gate-aggregate.json lossless-receiver-integrity.json`. A difference needs investigation (including Python/DEFLATE version), not an automatic dismissal or a claim of replication. Compare the evidence counts and exact-reconstruction/rejection tests separately from compressed byte counts.
+
 ```sh
 curl -L --fail 'https://huggingface.co/datasets/allenai/qasper/resolve/06806e4608976fc2fac0a090ac425d5b2b29caf4/qasper/validation/0000.parquet' -o qasper-validation-06806e4.parquet
 python gold_audit.py
